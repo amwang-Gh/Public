@@ -1,5 +1,5 @@
 window.SUPPLY_DATA = {
-  verifiedAt: "2026-11-26T07:00:00+08:00",
+  verifiedAt: "2026-11-30T07:00:00+08:00",
   markets: [
     {
       id: "brent",
@@ -77,17 +77,37 @@ window.SUPPLY_DATA = {
     },
   ],
   freight: {
-    reportDate: "2026-11-17",
+    reportDate: "2026-11-25",
     source: "Freightos",
-    sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/",
+    sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/",
     lanes: [
-      { id: "fbx01", name: { zh: "亚洲—美西", en: "Asia–US West Coast" }, value: 8460, unit: "USD/FEU approx.", change: 3, effectiveDate: "2026-11-17", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/" },
-      { id: "fbx03", name: { zh: "亚洲—美东", en: "Asia–US East Coast" }, value: 9850, unit: "USD/FEU approx.", change: 1, effectiveDate: "2026-11-17", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/" },
-      { id: "fbx11", name: { zh: "亚洲—北欧", en: "Asia–North Europe" }, value: 3400, unit: "USD/FEU approx.", change: 0, effectiveDate: "2026-11-17", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/" },
-      { id: "fbx13", name: { zh: "亚洲—地中海", en: "Asia–Mediterranean" }, value: 4300, unit: "USD/FEU approx.", change: -1, effectiveDate: "2026-11-17", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/" },
+      { id: "fbx01", name: { zh: "亚洲—美西", en: "Asia–US West Coast" }, value: 8000, unit: "USD/FEU approx.", change: -6, effectiveDate: "2026-11-25", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/" },
+      { id: "fbx03", name: { zh: "亚洲—美东", en: "Asia–US East Coast" }, value: 9800, unit: "USD/FEU approx.", change: 0, effectiveDate: "2026-11-25", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/" },
+      { id: "fbx11", name: { zh: "亚洲—北欧", en: "Asia–North Europe" }, value: 3300, unit: "USD/FEU approx.", change: -1, effectiveDate: "2026-11-25", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/" },
+      { id: "fbx13", name: { zh: "亚洲—地中海", en: "Asia–Mediterranean" }, value: 5200, unit: "USD/FEU approx.", change: 20, effectiveDate: "2026-11-25", source: "Freightos FBX", sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/" },
     ],
   },
   news: [
+    {
+      id: "sp-global-supply-chain-edge-2026-11-27",
+      publishedAt: "2026-11-27",
+      source: "S&P Global / Panjiva",
+      sourceUrl: "https://panjiva.com/supply-chain-research/articles/6329943_Connect",
+      tags: ["pcb", "casting", "precious-metal", "stamping", "machining", "cable-wire", "connectors", "busbar", "metal-fab", "plastics", "heatsink", "fans-blowers", "transformer", "power-supply", "passive", "circuit-breaker", "relay", "labels", "fasteners"],
+      title: { zh: "S&P Global供应链摘要提示新关税、技术管制与水资源压力", en: "S&P Global supply-chain brief flags new tariffs, technology controls and water stress" },
+      summary: { zh: "S&P Global 11月27日公开摘要称，美国拟针对14个经济体制造产能政策提出301关税，措施可能到2027年2月后才生效，并可能推动消费品提前备货；摘要同时指出技术出口管制仍在、设备成本上升，以及墨西哥瓜达拉哈拉水资源压力对技术产业的影响。上述内容包含机构分析和政策情景，并非关税已经生效或供应已经中断。", en: "S&P Global's public November 27 brief says proposed U.S. Section 301 duties tied to manufacturing-capacity policies across 14 economies may not take effect until after February 2027, potentially encouraging consumer-goods front-loading. It also flags persistent technology export controls, rising equipment costs and water stress affecting Guadalajara's technology sector. These are analysis and policy scenarios, not evidence that tariffs are already in force or supply has been interrupted." },
+      impact: { zh: "关注2027年初提前备货、技术设备成本和墨西哥电子供应链用水风险", en: "Monitor early-2027 front-loading, technology-equipment costs and water risk in Mexico's electronics chain" },
+    },
+    {
+      id: "unctad-maritime-trade-2026",
+      publishedAt: "2026-11-26",
+      source: "UNCTAD",
+      sourceUrl: "https://unctad.org/system/files/press-material/pr26020_rmt26_en.pdf",
+      tags: ["casting", "precious-metal", "stamping", "machining", "cable-wire", "connectors", "busbar", "metal-fab", "plastics", "heatsink", "fans-blowers", "transformer", "power-supply", "passive", "circuit-breaker", "relay", "labels", "fasteners"],
+      title: { zh: "UNCTAD预计2026年全球海运贸易零增长", en: "UNCTAD projects zero growth in global maritime trade for 2026" },
+      summary: { zh: "UNCTAD《2026年海运评述》预计，全球海运贸易在2025年增长1.9%后，2026年增速为零。主要航线与咽喉点中断正在拉长航程、增加燃料成本和港口拥堵，并提高运价波动。零增长是UNCTAD预测，不代表所有区域、航线或品类需求同步下降。", en: "UNCTAD's Review of Maritime Transport 2026 projects zero growth in global maritime trade in 2026 after 1.9% growth in 2025. Disruptions across major routes and chokepoints are lengthening voyages, increasing fuel costs and port congestion, and raising freight volatility. The zero-growth figure is an UNCTAD projection, not evidence that demand is falling uniformly across every region, lane or category." },
+      impact: { zh: "海运总量偏弱但咽喉点和区域拥堵仍可能推高交期与附加费", en: "Weak aggregate trade can coexist with chokepoint and regional congestion that raises lead times and surcharges" },
+    },
     {
       id: "kuehne-nagel-port-update-2026-11-24",
       publishedAt: "2026-11-24",
@@ -249,14 +269,14 @@ window.SUPPLY_DATA = {
       impact: { zh: "材料配额、涨价与交期延长风险", en: "Allocation, price and lead-time risk" },
     },
     {
-      id: "freightos-november-17-2026",
-      publishedAt: "2026-11-17",
+      id: "freightos-november-25-2026",
+      publishedAt: "2026-11-25",
       source: "Freightos",
-      sourceUrl: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/",
+      sourceUrl: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/",
       tags: ["pcb", "cable-wire", "connectors", "metal-fab", "plastics", "transformer", "power-supply"],
-      title: { zh: "跨太平洋海运小幅回升，中国至北美空运旺季价格继续上涨", en: "Transpacific ocean rates edge higher as China-North America air rates rise further" },
-      summary: { zh: "Freightos 11月17日周报显示，亚洲至美西运价上涨3%至约8,460美元/FEU，美东上涨1%至约9,850美元/FEU，北欧持平于约3,400美元/FEU，地中海下降1%至约4,300美元/FEU。中国至北美空运上涨16%至9.25美元/公斤，旺季需求叠加数据中心硬件货量和舱位偏紧；洛杉矶/长滩港口保安工会的11月20日罢工期限仍待解决。", en: "Freightos' November 17 update shows Asia-US West Coast rates up 3% to about $8,460/FEU, East Coast up 1% to about $9,850/FEU, North Europe level near $3,400/FEU and Mediterranean down 1% to about $4,300/FEU. China-North America air rates rose 16% to $9.25/kg as peak-season demand layered onto data-center hardware volumes and tight space. The November 20 LA/Long Beach watchmen's strike deadline remained unresolved." },
-      impact: { zh: "跨太平洋海空运成本维持高位，电子硬件急单风险上升", en: "Transpacific ocean and air costs remain high, raising risk for urgent electronics shipments" },
+      title: { zh: "跨太平洋海运开始回落，地中海航线单周上涨20%", en: "Transpacific ocean rates start easing while Mediterranean rates jump 20% in one week" },
+      summary: { zh: "Freightos 11月25日周报显示，亚洲至美西运价下降6%至约8,000美元/FEU，美东持平于约9,800美元/FEU，北欧下降1%至约3,300美元/FEU，地中海上涨20%至约5,200美元/FEU。中国至北美空运下降9%至8.40美元/公斤；洛杉矶/长滩港警卫工会达成临时协议，避免当时的劳工中断。", en: "Freightos' November 25 update reported Asia-US West Coast rates down 6% to about $8,000/FEU, East Coast stable near $9,800/FEU, North Europe down 1% to about $3,300/FEU and Mediterranean up 20% to about $5,200/FEU. China-North America air rates fell 9% to $8.40/kg, while a tentative watchmen agreement averted the immediate LA/Long Beach labor disruption." },
+      impact: { zh: "跨太平洋运价出现修正，但地中海与欧洲拥堵风险分化上行", en: "Transpacific rates are correcting while Mediterranean and European congestion risks diverge upward" },
     },
     {
       id: "evertiq-pcb-fr4-2026",
@@ -473,7 +493,7 @@ window.SUPPLY_DATA = {
     { id: "eia", name: "U.S. EIA", effectiveDate: "2026-11-24", verifiedAt: "2026-11-26T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
     { id: "eia-steo", name: "U.S. EIA STEO", effectiveDate: "2026-11-10", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.eia.gov/outlooks/steo/" },
     { id: "world-bank", name: "World Bank Commodity Markets", effectiveDate: "2026-10", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx" },
-    { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-11-17", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/us-air-cargo-recovering-from-outage-new-us-cn-tensions-ahead-of-talks-november-17-2026-update/" },
+    { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-11-25", verifiedAt: "2026-11-30T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/transpac-ocean-rates-finally-ease-us-tariff-announcement-coming-but-new-duties-could-be-months-away-november-25-2026-update/" },
     { id: "iea", name: "IEA", effectiveDate: "2026-07-16", verifiedAt: "2026-08-24T07:00:00+08:00", url: "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary" },
     { id: "gartner", name: "Gartner", effectiveDate: "2026-11-05", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-says-access-to-energy-is-becoming-a-major-constraint-on-supply-chain-growth" },
     { id: "iea-omr", name: "IEA Oil Market Report", effectiveDate: "2026-11-13", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.iea.org/reports/oil-market-report-november-2026" },
@@ -488,5 +508,7 @@ window.SUPPLY_DATA = {
     { id: "gartner-healthcare", name: "Gartner Healthcare Supply Chain", effectiveDate: "2026-11-18", verifiedAt: "2026-11-23T07:00:00+08:00", url: "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-announces-ranking-of-the-gartner-healthcare-supply-chain-top-25-for-2026" },
     { id: "nvidia-supply", name: "NVIDIA Supply Chain", effectiveDate: "2026-11-17", verifiedAt: "2026-11-26T07:00:00+08:00", url: "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx" },
     { id: "kuehne-nagel-ports", name: "Kuehne+Nagel Port Update", effectiveDate: "2026-11-24", verifiedAt: "2026-11-26T07:00:00+08:00", url: "https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-24-11-2026" },
+    { id: "sp-global-edge", name: "S&P Global / Panjiva", effectiveDate: "2026-11-27", verifiedAt: "2026-11-30T07:00:00+08:00", url: "https://panjiva.com/supply-chain-research/articles/6329943_Connect" },
+    { id: "unctad-rmt", name: "UNCTAD Review of Maritime Transport", effectiveDate: "2026-11-26", verifiedAt: "2026-11-30T07:00:00+08:00", url: "https://unctad.org/system/files/press-material/pr26020_rmt26_en.pdf" },
   ],
 };
