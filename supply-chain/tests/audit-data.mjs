@@ -85,9 +85,9 @@ if (!html.includes("<b>12.01</b>") || html.includes("<b>11.25</b>")) {
 if (html.includes("八月原材料价格普遍反弹") || html.includes("世界银行能源价格指数八月环比回升")) {
   throw new Error("August material commentary remains");
 }
-if (data.verifiedAt < "2026-12-03") throw new Error("Site verification date is stale");
+if (data.verifiedAt < "2026-12-07") throw new Error("Site verification date is stale");
 const brent = data.markets.find((item) => item.id === "brent");
-if (!brent || brent.effectiveDate !== "2026-12-01" || brent.value !== 98.28) {
+if (!brent || brent.effectiveDate !== "2026-12-03" || brent.value !== 99.52) {
   throw new Error("Latest verified EIA Brent observation is missing");
 }
 for (const [id, value] of Object.entries({ "energy-index": -20, "metals-index": -5.4, "precious-index": -8.7 })) {
@@ -165,6 +165,12 @@ if (!data.news.some((story) => story.id === "freightos-december-1-2026")) {
 }
 if (!data.news.some((story) => story.id === "gartner-procurement-ai-value-2026")) {
   throw new Error("Latest Gartner procurement release is missing");
+}
+if (!data.news.some((story) => story.id === "semi-quarterly-pulse-q4-2026")) {
+  throw new Error("Latest SEMI supply-chain pulse is missing");
+}
+if (!data.news.some((story) => story.id === "semi-equipment-billings-q3-2026")) {
+  throw new Error("Latest SEMI equipment billings are missing");
 }
 
 const assertBilingual = (value, label) => {

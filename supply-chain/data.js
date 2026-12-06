@@ -1,17 +1,17 @@
 window.SUPPLY_DATA = {
-  verifiedAt: "2026-12-03T07:00:00+08:00",
+  verifiedAt: "2026-12-07T07:00:00+08:00",
   markets: [
     {
       id: "brent",
       name: { zh: "布伦特原油现货价", en: "Brent crude spot price" },
-      value: 98.28,
+      value: 99.52,
       unit: "USD/bbl",
       change: null,
-      effectiveDate: "2026-12-01",
-      verifiedAt: "2026-12-03T07:00:00+08:00",
+      effectiveDate: "2026-12-03",
+      verifiedAt: "2026-12-07T07:00:00+08:00",
       source: "U.S. EIA",
       sourceUrl: "https://www.eia.gov/todayinenergy/prices.php",
-      note: { zh: "2026年12月1日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 1, 2026; EIA daily price snapshot" },
+      note: { zh: "2026年12月3日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 3, 2026; EIA daily price snapshot" },
     },
     {
       id: "energy-index",
@@ -88,6 +88,26 @@ window.SUPPLY_DATA = {
     ],
   },
   news: [
+    {
+      id: "semi-quarterly-pulse-q4-2026",
+      publishedAt: "2026-12-03",
+      source: "SEMI / Beebolt",
+      sourceUrl: "https://www.semi.org/en/semi-press-release/semi-launches-quarterly-pulse-survey-with-beebolt-inaugural-edition-flags-widening-pcb-and-component-lead-times",
+      tags: ["pcb", "connectors", "cable-wire", "power-supply", "passive", "circuit-breaker", "relay"],
+      title: { zh: "SEMI季度调查显示PCB与被动元件交期压力扩大", en: "SEMI quarterly survey flags widening PCB and passive-component lead times" },
+      summary: { zh: "SEMI与Beebolt 12月3日发布的首次季度脉冲调查显示，回答PCB问题的电子制造商全部报告供应商交期较上季度延长；89%的零部件供应商报告被动与频率元件交期延长，85%报告订单积压增加。调查在不足四周内收到110多份回复，属于参与者感受调查，并非全市场统计或统一交期天数。", en: "SEMI and Beebolt's first Quarterly Pulse, released December 3, says every electronics maker answering the PCB question reported longer supplier lead times than in the prior quarter. Among parts and components suppliers, 89% reported longer passive and frequency-component lead times and 85% reported higher backlogs. The survey drew more than 110 responses in under four weeks; it reflects participant experience, not a full-market census or a single lead-time figure." },
+      impact: { zh: "PCB、被动件和频率元件应提高交期与积压监测频率，并逐供应商确认实际周数", en: "Increase lead-time and backlog monitoring for PCBs, passives and frequency components, and confirm actual weeks supplier by supplier" },
+    },
+    {
+      id: "semi-equipment-billings-q3-2026",
+      publishedAt: "2026-12-03",
+      source: "SEMI / SEAJ",
+      sourceUrl: "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+      tags: ["pcb", "connectors", "heatsink", "fans-blowers", "transformer", "power-supply", "passive", "relay"],
+      title: { zh: "SEMI：第三季度全球半导体设备账单同比增长45%", en: "SEMI reports global semiconductor equipment billings rose 45% year over year in Q3" },
+      summary: { zh: "SEMI基于会员与日本半导体制造装置协会数据称，2026年第三季度全球半导体设备账单达到488.4亿美元，同比增长45%、环比增长21%，连续第三个季度创纪录。该数据支持人工智能与先进计算产能投资仍强的判断，但设备账单不等同于芯片、PCB或电子零件已经交付。", en: "SEMI says global semiconductor equipment billings reached $48.84 billion in Q3 2026, up 45% year over year and 21% quarter over quarter, based on member and Semiconductor Equipment Association of Japan data. The third consecutive record quarter supports continued AI and advanced-computing capacity investment, but equipment billings do not equal delivered chips, PCBs or electronic components." },
+      impact: { zh: "先进制造投资继续支撑高端电子、互连、热管理和电源链需求", en: "Advanced-manufacturing investment continues to support demand across high-end electronics, interconnect, thermal and power chains" },
+    },
     {
       id: "gartner-procurement-ai-value-2026",
       publishedAt: "2026-12-01",
@@ -506,7 +526,7 @@ window.SUPPLY_DATA = {
     },
   },
   sources: [
-    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-01", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
+    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-03", verifiedAt: "2026-12-07T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
     { id: "eia-steo", name: "U.S. EIA STEO", effectiveDate: "2026-11-10", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.eia.gov/outlooks/steo/" },
     { id: "world-bank", name: "World Bank Commodity Markets", effectiveDate: "2026-11", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx" },
     { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-12-01", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/" },
@@ -527,5 +547,7 @@ window.SUPPLY_DATA = {
     { id: "sp-global-edge", name: "S&P Global / Panjiva", effectiveDate: "2026-11-27", verifiedAt: "2026-11-30T07:00:00+08:00", url: "https://panjiva.com/supply-chain-research/articles/6329943_Connect" },
     { id: "unctad-rmt", name: "UNCTAD Review of Maritime Transport", effectiveDate: "2026-11-26", verifiedAt: "2026-11-30T07:00:00+08:00", url: "https://unctad.org/system/files/press-material/pr26020_rmt26_en.pdf" },
     { id: "gartner-procurement", name: "Gartner Procurement", effectiveDate: "2026-12-01", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers" },
+    { id: "semi-pulse", name: "SEMI / Beebolt Quarterly Pulse", effectiveDate: "2026-12-03", verifiedAt: "2026-12-07T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/semi-launches-quarterly-pulse-survey-with-beebolt-inaugural-edition-flags-widening-pcb-and-component-lead-times" },
+    { id: "semi-equipment", name: "SEMI / SEAJ WWSEMS", effectiveDate: "2026-12-03", verifiedAt: "2026-12-07T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports" },
   ],
 };
