@@ -1,17 +1,17 @@
 window.SUPPLY_DATA = {
-  verifiedAt: "2026-12-10T07:00:00+08:00",
+  verifiedAt: "2026-12-14T07:00:00+08:00",
   markets: [
     {
       id: "brent",
       name: { zh: "布伦特原油现货价", en: "Brent crude spot price" },
-      value: 101.36,
+      value: 90.83,
       unit: "USD/bbl",
       change: null,
-      effectiveDate: "2026-12-08",
-      verifiedAt: "2026-12-10T07:00:00+08:00",
+      effectiveDate: "2026-12-10",
+      verifiedAt: "2026-12-14T07:00:00+08:00",
       source: "U.S. EIA",
       sourceUrl: "https://www.eia.gov/todayinenergy/prices.php",
-      note: { zh: "2026年12月8日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 8, 2026; EIA daily price snapshot" },
+      note: { zh: "2026年12月10日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 10, 2026; EIA daily price snapshot" },
     },
     {
       id: "energy-index",
@@ -88,6 +88,16 @@ window.SUPPLY_DATA = {
     ],
   },
   news: [
+    {
+      id: "sp-global-november-pmi-trade-2026",
+      publishedAt: "2026-12-07",
+      source: "S&P Global Market Intelligence",
+      sourceUrl: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/elevated-inflation-and-uncertainties-weigh-on-global-trade-growth-in-november",
+      tags: ["pcb", "casting", "precious-metal", "stamping", "machining", "cable-wire", "connectors", "busbar", "metal-fab", "plastics", "heatsink", "fans-blowers", "transformer", "power-supply", "passive", "circuit-breaker", "relay", "labels", "fasteners"],
+      title: { zh: "S&P Global：11月全球商品出口增速放缓，供应商交期继续承压", en: "S&P Global: Global goods export growth slowed in November as supplier lead times remained under pressure" },
+      summary: { zh: "S&P Global与J.P. Morgan编制的11月全球制造业PMI新出口订单指数为50.6，低于10月的51.0，但连续第四个月高于50。调查同时显示供应商交付时间进一步恶化，人工智能相关需求继续支持日本、台湾等地的电子和技术出口。PMI来自企业问卷，是扩张或收缩的方向性调查指标，不是海关贸易额、实际交期天数或全市场供需统计。", en: "The S&P Global and J.P. Morgan Global Manufacturing PMI New Export Orders Index registered 50.6 in November, down from 51.0 in October but above 50 for a fourth month. The survey also indicated a further deterioration in supplier delivery times, while AI-related demand continued to support electronics and technology exports in markets including Japan and Taiwan. PMI is a directional business survey, not customs trade value, actual lead-time days or a full-market supply-demand census." },
+      impact: { zh: "电子与工业品采购应把出口需求韧性、交期延长和运输成本一并纳入2027年初采购计划", en: "Electronics and industrial sourcing plans for early 2027 should account for resilient export demand, longer lead times and transport costs together" },
+    },
     {
       id: "semi-equipment-forecast-2026",
       publishedAt: "2026-12-08",
@@ -556,7 +566,7 @@ window.SUPPLY_DATA = {
     },
   },
   sources: [
-    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
+    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-10", verifiedAt: "2026-12-14T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
     { id: "eia-steo", name: "U.S. EIA STEO", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.eia.gov/outlooks/steo/archives/dec26.pdf" },
     { id: "world-bank", name: "World Bank Commodity Markets", effectiveDate: "2026-11", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx" },
     { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/" },
@@ -580,5 +590,6 @@ window.SUPPLY_DATA = {
     { id: "semi-pulse", name: "SEMI / Beebolt Quarterly Pulse", effectiveDate: "2026-12-03", verifiedAt: "2026-12-07T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/semi-launches-quarterly-pulse-survey-with-beebolt-inaugural-edition-flags-widening-pcb-and-component-lead-times" },
     { id: "semi-equipment", name: "SEMI / SEAJ WWSEMS", effectiveDate: "2026-12-03", verifiedAt: "2026-12-07T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports" },
     { id: "semi-forecast", name: "SEMI Equipment Forecast", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports" },
+    { id: "sp-global-pmi", name: "S&P Global / J.P. Morgan PMI", effectiveDate: "2026-11", verifiedAt: "2026-12-14T07:00:00+08:00", url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/elevated-inflation-and-uncertainties-weigh-on-global-trade-growth-in-november" },
   ],
 };

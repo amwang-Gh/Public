@@ -85,9 +85,9 @@ if (!html.includes("<b>12.08</b>") || html.includes("<b>12.01</b>")) {
 if (html.includes("八月原材料价格普遍反弹") || html.includes("世界银行能源价格指数八月环比回升")) {
   throw new Error("August material commentary remains");
 }
-if (data.verifiedAt < "2026-12-10") throw new Error("Site verification date is stale");
+if (data.verifiedAt < "2026-12-14") throw new Error("Site verification date is stale");
 const brent = data.markets.find((item) => item.id === "brent");
-if (!brent || brent.effectiveDate !== "2026-12-08" || brent.value !== 101.36) {
+if (!brent || brent.effectiveDate !== "2026-12-10" || brent.value !== 90.83) {
   throw new Error("Latest verified EIA Brent observation is missing");
 }
 for (const [id, value] of Object.entries({ "energy-index": -20, "metals-index": -5.4, "precious-index": -8.7 })) {
@@ -180,6 +180,9 @@ if (!data.news.some((story) => story.id === "eia-steo-december-2026")) {
 }
 if (!data.news.some((story) => story.id === "semi-equipment-forecast-2026")) {
   throw new Error("Latest SEMI equipment forecast is missing");
+}
+if (!data.news.some((story) => story.id === "sp-global-november-pmi-trade-2026")) {
+  throw new Error("Latest S&P Global PMI trade signal is missing");
 }
 
 const assertBilingual = (value, label) => {
