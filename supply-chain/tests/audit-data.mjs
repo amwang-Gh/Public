@@ -79,15 +79,15 @@ for (const id of [
 }
 if (html.includes("DATA LIVE")) throw new Error("False live-data label remains");
 if (html.includes("07.22")) throw new Error("Stale Freightos report date remains");
-if (!html.includes("<b>12.08</b>") || html.includes("<b>12.01</b>")) {
+if (!html.includes("<b>12.15</b>") || html.includes("<b>12.08</b>")) {
   throw new Error("Freightos badge date is stale");
 }
 if (html.includes("八月原材料价格普遍反弹") || html.includes("世界银行能源价格指数八月环比回升")) {
   throw new Error("August material commentary remains");
 }
-if (data.verifiedAt < "2026-12-14") throw new Error("Site verification date is stale");
+if (data.verifiedAt < "2026-12-17") throw new Error("Site verification date is stale");
 const brent = data.markets.find((item) => item.id === "brent");
-if (!brent || brent.effectiveDate !== "2026-12-10" || brent.value !== 90.83) {
+if (!brent || brent.effectiveDate !== "2026-12-15" || brent.value !== 83.33) {
   throw new Error("Latest verified EIA Brent observation is missing");
 }
 for (const [id, value] of Object.entries({ "energy-index": -20, "metals-index": -5.4, "precious-index": -8.7 })) {
@@ -96,13 +96,13 @@ for (const [id, value] of Object.entries({ "energy-index": -20, "metals-index": 
     throw new Error(`${id} October World Bank index change is missing`);
   }
 }
-if (data.freight.reportDate < "2026-12-08") throw new Error("Freightos report date is stale");
+if (data.freight.reportDate < "2026-12-15") throw new Error("Freightos report date is stale");
 for (const [id, value, change] of [
-  ["fbx01", 6824, -9], ["fbx03", 8500, -6], ["fbx11", 4071, 16], ["fbx13", 6824, 20],
+  ["fbx01", 6600, -3], ["fbx03", 8300, -2], ["fbx11", 4450, 9], ["fbx13", 7000, 6],
 ]) {
   const lane = data.freight.lanes.find((item) => item.id === id);
-  if (!lane || lane.effectiveDate !== "2026-12-08" || lane.value !== value || lane.change !== change) {
-    throw new Error(`${id} December 8 Freightos observation is missing`);
+  if (!lane || lane.effectiveDate !== "2026-12-15" || lane.value !== value || lane.change !== change) {
+    throw new Error(`${id} December 15 Freightos observation is missing`);
   }
 }
 if (data.materials.copper.lastActual < "2026-11") throw new Error("World Bank material data is stale");
@@ -183,6 +183,12 @@ if (!data.news.some((story) => story.id === "semi-equipment-forecast-2026")) {
 }
 if (!data.news.some((story) => story.id === "sp-global-november-pmi-trade-2026")) {
   throw new Error("Latest S&P Global PMI trade signal is missing");
+}
+if (!data.news.some((story) => story.id === "freightos-december-15-2026")) {
+  throw new Error("December 15 Freightos weekly news is missing");
+}
+if (!data.news.some((story) => story.id === "gartner-warehouse-robotics-risk-2026")) {
+  throw new Error("Latest Gartner warehouse robotics risk signal is missing");
 }
 
 const assertBilingual = (value, label) => {
