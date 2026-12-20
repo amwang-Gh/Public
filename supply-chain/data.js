@@ -1,17 +1,17 @@
 window.SUPPLY_DATA = {
-  verifiedAt: "2026-12-17T07:00:00+08:00",
+  verifiedAt: "2026-12-21T07:00:00+08:00",
   markets: [
     {
       id: "brent",
       name: { zh: "布伦特原油现货价", en: "Brent crude spot price" },
-      value: 83.33,
+      value: 92.59,
       unit: "USD/bbl",
       change: null,
-      effectiveDate: "2026-12-15",
-      verifiedAt: "2026-12-17T07:00:00+08:00",
+      effectiveDate: "2026-12-17",
+      verifiedAt: "2026-12-21T07:00:00+08:00",
       source: "U.S. EIA",
-      sourceUrl: "https://www.eia.gov/todayinenergy/prices.php",
-      note: { zh: "2026年12月15日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 15, 2026; EIA daily price snapshot" },
+      sourceUrl: "https://www.eia.gov/petroleum/prices/",
+      note: { zh: "2026年12月17日现货价；EIA石油现货价格表", en: "Spot price for December 17, 2026; EIA petroleum spot-price table" },
     },
     {
       id: "energy-index",
@@ -88,6 +88,16 @@ window.SUPPLY_DATA = {
     ],
   },
   news: [
+    {
+      id: "iea-omr-december-2026",
+      publishedAt: "2026-12-11",
+      source: "IEA",
+      sourceUrl: "https://www.iea.org/reports/oil-market-report-december-2026",
+      tags: ["casting", "precious-metal", "stamping", "machining", "cable-wire", "busbar", "metal-fab", "plastics", "transformer", "power-supply", "labels", "fasteners"],
+      title: { zh: "IEA：12月油市报告下调需求并提示供应中断风险仍高", en: "IEA: December oil report cuts demand outlook while supply-disruption risks remain high" },
+      summary: { zh: "IEA 12月报告预计，2026年第四季度及全年全球石油需求均同比减少270万桶/日，2027年反弹220万桶/日至1.044亿桶/日；11月全球供应环比减少230万桶/日至1.031亿桶/日。IEA称中东与俄罗斯能源基础设施遇袭加剧供应风险，并将2027年供应预测下调130万桶/日。上述数字为机构估算与预测，不是最终统计。", en: "The IEA's December report estimates global oil demand will contract by 2.7 mb/d year on year in both 4Q26 and 2026 overall, before rebounding by 2.2 mb/d to 104.4 mb/d in 2027. Global supply fell by an estimated 2.3 mb/d month on month to 103.1 mb/d in November. The IEA cites attacks on energy infrastructure in the Middle East and Russia and cut its 2027 supply forecast by 1.3 mb/d. These figures are agency estimates and forecasts, not final statistics." },
+      impact: { zh: "能源密集型金属、塑料和运输采购应同时评估现货回落、供应中断与柴油市场偏紧的情景", en: "Energy-intensive metals, plastics and logistics sourcing should stress-test spot-price easing against disruption risk and persistent diesel tightness" },
+    },
     {
       id: "gartner-warehouse-robotics-risk-2026",
       publishedAt: "2026-12-15",
@@ -586,13 +596,13 @@ window.SUPPLY_DATA = {
     },
   },
   sources: [
-    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-15", verifiedAt: "2026-12-17T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
+    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-17", verifiedAt: "2026-12-21T07:00:00+08:00", url: "https://www.eia.gov/petroleum/prices/" },
     { id: "eia-steo", name: "U.S. EIA STEO", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.eia.gov/outlooks/steo/archives/dec26.pdf" },
     { id: "world-bank", name: "World Bank Commodity Markets", effectiveDate: "2026-11", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx" },
     { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-12-15", verifiedAt: "2026-12-17T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/transpac-and-asia-europe-ocean-rates-continue-to-diverge-december-15-2026-update/" },
     { id: "iea", name: "IEA", effectiveDate: "2026-07-16", verifiedAt: "2026-08-24T07:00:00+08:00", url: "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary" },
     { id: "gartner", name: "Gartner", effectiveDate: "2026-11-05", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-says-access-to-energy-is-becoming-a-major-constraint-on-supply-chain-growth" },
-    { id: "iea-omr", name: "IEA Oil Market Report", effectiveDate: "2026-11-13", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.iea.org/reports/oil-market-report-november-2026" },
+    { id: "iea-omr", name: "IEA Oil Market Report", effectiveDate: "2026-12-11", verifiedAt: "2026-12-21T07:00:00+08:00", url: "https://www.iea.org/reports/oil-market-report-december-2026" },
     { id: "iea-energy", name: "IEA Energy Security", effectiveDate: "2026-10-15", verifiedAt: "2026-10-22T07:00:00+08:00", url: "https://www.iea.org/news/iea-governing-board-statement-on-energy-markets-and-security" },
     { id: "semi", name: "SEMI", effectiveDate: "2026-11-04", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.semi.org/en/semi-press-release/worldwide-silicon-wafer-shipments-increase-13.4-percent-year-on-year-in-q3-2026-semi-reports" },
     { id: "semi-scm", name: "SEMI / McKinsey SCM Survey", effectiveDate: "2026-11-17", verifiedAt: "2026-11-19T07:00:00+08:00", url: "https://www.semi.org/en/event/demand-back-your-supply-chain-ready" },
