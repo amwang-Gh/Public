@@ -1,17 +1,17 @@
 window.SUPPLY_DATA = {
-  verifiedAt: "2026-12-24T07:00:00+08:00",
+  verifiedAt: "2026-12-28T07:00:00+08:00",
   markets: [
     {
       id: "brent",
       name: { zh: "布伦特原油现货价", en: "Brent crude spot price" },
-      value: 93.05,
+      value: 90.11,
       unit: "USD/bbl",
       change: null,
-      effectiveDate: "2026-12-22",
-      verifiedAt: "2026-12-24T07:00:00+08:00",
+      effectiveDate: "2026-12-24",
+      verifiedAt: "2026-12-28T07:00:00+08:00",
       source: "U.S. EIA",
-      sourceUrl: "https://www.eia.gov/todayinenergy/prices.php",
-      note: { zh: "2026年12月22日批发市场收盘现货价；EIA每日价格快照", en: "Wholesale spot close for December 22, 2026; EIA daily price snapshot" },
+      sourceUrl: "https://www.eia.gov/petroleum/prices/table.php?period=D&table_key=PET_PRI_SPT_S1_D",
+      note: { zh: "2026年12月24日布伦特欧洲现货价；EIA石油现货价格表", en: "Europe Brent spot price for December 24, 2026; EIA petroleum spot-price table" },
     },
     {
       id: "energy-index",
@@ -88,6 +88,16 @@ window.SUPPLY_DATA = {
     ],
   },
   news: [
+    {
+      id: "sp-global-december-flash-pmi-2026",
+      publishedAt: "2026-12-17",
+      source: "S&P Global Market Intelligence",
+      sourceUrl: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/developed-economy-growth-slowdown-deepens-in-december",
+      tags: ["pcb", "casting", "precious-metal", "stamping", "machining", "cable-wire", "connectors", "busbar", "metal-fab", "plastics", "heatsink", "fans-blowers", "transformer", "power-supply", "passive", "circuit-breaker", "relay", "labels", "fasteners"],
+      title: { zh: "S&P Global：12月G4增长放缓，供应商交期仍显著延长", en: "S&P Global: G4 growth slowed in December while supplier lead times remained stretched" },
+      summary: { zh: "S&P Global 12月闪值PMI显示，美国、欧元区、日本和英国的GDP加权产出指数由11月的52.9降至51.4，为6月以来最低；新订单增速也降至6月以来最低。与此同时，G4供应商交付时间平均延长至2022年以来较严重水平之一，原材料短缺推高投入成本。PMI为企业问卷形成的方向性闪值指标，不是最终GDP、实际交期天数或全市场供需统计。", en: "S&P Global's December flash PMIs show the GDP-weighted G4 output index falling from 52.9 in November to 51.4, the lowest since June, while new-order growth also slowed to a June low. At the same time, average G4 supplier delivery times lengthened to one of the greatest extents since 2022 and material scarcities raised input costs. PMI is a directional flash survey, not final GDP, actual lead-time days or a full-market supply-demand census." },
+      impact: { zh: "采购应区分终端需求降温与关键投入品交期仍紧的错位，避免仅凭宏观放缓下调安全库存", en: "Sourcing teams should separate softer end demand from persistent critical-input lead-time pressure rather than cutting safety stock on macro weakness alone" },
+    },
     {
       id: "freightos-december-23-2026",
       publishedAt: "2026-12-23",
@@ -616,7 +626,7 @@ window.SUPPLY_DATA = {
     },
   },
   sources: [
-    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-22", verifiedAt: "2026-12-24T07:00:00+08:00", url: "https://www.eia.gov/todayinenergy/prices.php" },
+    { id: "eia", name: "U.S. EIA", effectiveDate: "2026-12-24", verifiedAt: "2026-12-28T07:00:00+08:00", url: "https://www.eia.gov/petroleum/prices/table.php?period=D&table_key=PET_PRI_SPT_S1_D" },
     { id: "eia-steo", name: "U.S. EIA STEO", effectiveDate: "2026-12-08", verifiedAt: "2026-12-10T07:00:00+08:00", url: "https://www.eia.gov/outlooks/steo/archives/dec26.pdf" },
     { id: "world-bank", name: "World Bank Commodity Markets", effectiveDate: "2026-11", verifiedAt: "2026-12-03T07:00:00+08:00", url: "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx" },
     { id: "freightos", name: "Freightos FBX", effectiveDate: "2026-12-23", verifiedAt: "2026-12-24T07:00:00+08:00", url: "https://www.freightos.com/freight-resources/transpac-ocean-rates-rebounding-on-possible-frontloading-december-15-2026-update/" },
@@ -643,5 +653,6 @@ window.SUPPLY_DATA = {
     { id: "sp-global-pmi", name: "S&P Global / J.P. Morgan PMI", effectiveDate: "2026-11", verifiedAt: "2026-12-14T07:00:00+08:00", url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/elevated-inflation-and-uncertainties-weigh-on-global-trade-growth-in-november" },
     { id: "gartner-robotics", name: "Gartner Warehouse Robotics", effectiveDate: "2026-12-15", verifiedAt: "2026-12-17T07:00:00+08:00", url: "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments" },
     { id: "semi-us-investment", name: "SEMI / Samsung / TSMC", effectiveDate: "2026-12-17", verifiedAt: "2026-12-24T07:00:00+08:00", url: "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing" },
+    { id: "sp-global-flash-pmi", name: "S&P Global Flash PMI", effectiveDate: "2026-12", verifiedAt: "2026-12-28T07:00:00+08:00", url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/developed-economy-growth-slowdown-deepens-in-december" },
   ],
 };
